@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>PSYCOM — Campagne 2026 : Dépression &amp; Santé mentale (15–25 ans)</title>
+    <meta name="description" content="Campagne PSYCOM 2026 de sensibilisation : comprendre, déstigmatiser et trouver une aide gratuite et adaptée pour les 15–25 ans." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#contenu">Aller au contenu</a>
+
+    <!-- Barre de progression scroll -->
+    <div id="scroll-bar" aria-hidden="true"></div>
+
+    <!-- Fond ambiant — blobs flottants, aucun tile -->
+    <div class="bg--fixed" aria-hidden="true">
+      <div class="blob blob--1" data-parallax-layer data-speed="0.12"></div>
+      <div class="blob blob--2" data-parallax-layer data-speed="0.08"></div>
+      <div class="blob blob--3" data-parallax-layer data-speed="0.16"></div>
+    </div>
+
+    <!-- ════════════════════════════════════════════
+         NAVIGATION FIXÉE
+         ════════════════════════════════════════════ -->
+    <nav class="site-nav" aria-label="Navigation principale">
+      <a class="brand" href="#contenu">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">PSYCOM</span>
+        <span class="brand-sub">Campagne 2026</span>
+      </a>
+      <div class="nav-links">
+        <a href="#constat">Constat</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#ressources">Ressources</a>
+        <a class="nav-cta" href="#agir">Agir maintenant</a>
+      </div>
+    </nav>
+
+    <!-- ════════════════════════════════════════════
+         HERO — plein écran, narratif
+         ════════════════════════════════════════════ -->
+    <header class="site-header" id="contenu">
+      <div class="hero">
+        <p class="hero-eyebrow">PSYCOM · Santé mentale · 15–25 ans</p>
+        <h1 class="hero-title reveal" data-split="letters">
+          Dépression, anxiété, mal-être.<br>
+          <em>Des ressources gratuites pour les 15–25 ans.</em>
+        </h1>
+        <p class="hero-lead reveal" style="--d:180ms">
+          PSYCOM recense les dispositifs d'aide accessibles,
+          explique comment s'y orienter, et permet de se préparer
+          à un premier contact — sans compte, sans diagnostic.
+        </p>
+        <div class="hero-actions reveal" style="--d:300ms">
+          <a class="btn btn--primary" href="#constat">Voir les chiffres</a>
+          <a class="btn btn--ghost"   href="#parcours">Trouver de l'aide</a>
+        </div>
+        <p class="hero-note reveal" style="--d:440ms">
+          Anonyme · gratuit · sans jugement
+        </p>
+      </div>
+      <p class="scroll-hint" aria-hidden="true">Défiler</p>
+    </header>
+
+    <main class="main">
+
+      <!-- ════════════════════════════════════════
+           CONSTAT — intro + beats cinématiques
+           ════════════════════════════════════════ -->
+      <section id="constat" class="section section--stats">
+
+        <div class="section-intro">
+          <h2 class="h2 reveal" data-split="letters">La réalité des 15–25 ans.</h2>
+          <p class="sub reveal" style="--d:100ms">
+            Ces données permettent de mesurer l'ampleur du mal-être chez les jeunes
+            et de comprendre pourquoi les barrières à l'accès aux soins restent élevées.
+          </p>
+        </div>
+
+        <!-- ── Beats full-bleed ── -->
+        <div class="story" id="story">
+
+          <!-- ── Beat 1 ── -->
+          <article class="beat beat--left" data-beat id="beat-1">
+            <div class="beat-stat" data-beat-stat>
+              <p class="stat-eyebrow">Temps d'écran quotidien (15–24 ans)</p>
+              <span class="stat-num">
+                <span class="count" data-count="5" data-prefix="≈ " data-suffix=" h">0</span>
+              </span>
+              <p class="stat-label">
+                par jour sur smartphone en moyenne — soit autant de temps passé à scroller
+                que la plupart des gens passent à dormir (Médiamétrie, 2023).
+              </p>
+            </div>
+            <div class="beat-text" data-beat-text>
+              <div class="beat-text-body">
+                <h3 class="h3">Être connecté ne suffit pas à se sentir moins seul·e</h3>
+                <p class="p">
+                  5 heures d'écran par jour, et pourtant tu peux te sentir vide, épuisé·e, coupé·e de tout.
+                  Ce n'est pas une question de volonté ou de « mauvaise utilisation » : la saturation
+                  numérique, c'est réel, et ça a un impact direct sur ton sommeil et ton humeur.
+                </p>
+              </div>
+              <div class="beat-continue">
+                <button class="btn-continue" type="button" data-continue="beat-2">
+                  Continuer
+                  <span class="btn-continue-arrow" aria-hidden="true">↓</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ── Breather 1 ── -->
+          <article class="breather" id="beat-2" data-chapter>
+            <div class="breather-inner reveal">
+              <p class="breather-tag">À retenir</p>
+              <p class="breather-quote">
+                Se sentir épuisé sans raison apparente,
+                ce n'est pas une faiblesse. C'est un signal.
+              </p>
+            </div>
+          </article>
+
+          <!-- ── Beat 2 ── -->
+          <article class="beat beat--right" data-beat id="beat-3">
+            <div class="beat-stat" data-beat-stat>
+              <p class="stat-eyebrow">Difficultés psychologiques (étudiants)</p>
+              <span class="stat-num stat-num--deep">
+                <span class="count" data-count="3" data-suffix=" / 5">0</span>
+              </span>
+              <p class="stat-label">
+                étudiants sur 5 déclarent avoir traversé des difficultés psychologiques
+                dans l'année — stress chronique, anxiété, perte de sens (OVE, 2023).
+              </p>
+            </div>
+            <div class="beat-text" data-beat-text>
+              <div class="beat-text-body">
+                <h3 class="h3">3 sur 5 — et pourtant beaucoup ne disent rien</h3>
+                <p class="p">
+                  Si tu te retrouves dans ce chiffre, tu n'as pas à l'expliquer ou à le justifier.
+                  Beaucoup de jeunes traversent exactement la même chose sans que ça se voit de l'extérieur.
+                  Stresser pour les partiels, se sentir dépassé·e, perdre l'élan — ce sont des
+                  signaux réels, pas des caprices.
+                </p>
+              </div>
+              <div class="beat-continue">
+                <button class="btn-continue" type="button" data-continue="beat-4">
+                  Continuer
+                  <span class="btn-continue-arrow" aria-hidden="true">↓</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ── Breather 2 ── -->
+          <article class="breather" id="beat-4" data-chapter>
+            <div class="breather-inner reveal">
+              <p class="breather-tag">À retenir</p>
+              <p class="breather-quote">
+                Pas besoin de poser un diagnostic sur ce qu'on ressent.
+                Exprimer un mal-être suffit pour initier un premier contact.
+              </p>
+            </div>
+          </article>
+
+          <!-- ── Beat 3 ── -->
+          <article class="beat beat--left" data-beat id="beat-5">
+            <div class="beat-stat" data-beat-stat>
+              <p class="stat-eyebrow">Épisode dépressif (18–24 ans)</p>
+              <span class="stat-num stat-num--clay">
+                <span class="count" data-count="21" data-suffix=" %">0</span>
+              </span>
+              <p class="stat-label">
+                des 18–24 ans ont vécu un épisode dépressif dans l'année.
+                1 jeune sur 5 — Santé publique France, 2023.
+              </p>
+            </div>
+            <div class="beat-text" data-beat-text>
+              <div class="beat-text-body">
+                <h3 class="h3">1 sur 5, c'est ton voisin de TD, ton colocataire, peut-être toi</h3>
+                <p class="p">
+                  21 %, ce n'est pas une statistique lointaine. Dans une promo de 100 étudiants,
+                  ça représente 21 personnes qui ont traversé un épisode dépressif — sans
+                  forcément le dire. Ce chiffre existe pour que tu saches :
+                  si tu vis quelque chose de lourd, tu n'inventes rien, et tu n'es pas seul·e.
+                </p>
+              </div>
+              <div class="beat-continue">
+                <button class="btn-continue" type="button" data-continue="beat-6">
+                  Continuer
+                  <span class="btn-continue-arrow" aria-hidden="true">↓</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ── Breather 3 ── -->
+          <article class="breather" id="beat-6" data-chapter>
+            <div class="breather-inner reveal">
+              <p class="breather-tag">À retenir</p>
+              <p class="breather-quote">
+                Ressentir quelque chose sans pouvoir l'expliquer
+                est déjà une raison valable de consulter.
+              </p>
+            </div>
+          </article>
+
+          <!-- ── Beat 4 ── -->
+          <article class="beat beat--right" data-beat id="beat-7">
+            <div class="beat-stat" data-beat-stat>
+              <p class="stat-eyebrow">1er poste de dépenses de santé en France</p>
+              <span class="stat-num stat-num--sage">
+                <span class="count" data-count="23" data-suffix=" Md€">0</span>
+              </span>
+              <p class="stat-label">
+                dépensés chaque année pour les maladies psychiatriques — davantage que
+                les maladies cardiovasculaires (Assurance Maladie, 2021).
+              </p>
+            </div>
+            <div class="beat-text" data-beat-text>
+              <div class="beat-text-body">
+                <h3 class="h3">La santé mentale, c'est une vraie maladie — pas un « coup de mou »</h3>
+                <p class="p">
+                  23 milliards, ça montre que la dépression et l'anxiété ne sont pas des
+                  fragilités personnelles : ce sont des pathologies reconnues, prises en charge,
+                  et traitables. Si tu souffres, tu mérites exactement le même accès aux soins
+                  que pour n'importe quelle autre maladie.
+                </p>
+              </div>
+              <div class="beat-continue">
+                <button class="btn-continue" type="button" data-continue="parcours">
+                  Trouver une aide
+                  <span class="btn-continue-arrow" aria-hidden="true">↓</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /story -->
+      </section>
+
+      <!-- ════════════════════════════════════════
+           PARCOURS — 4 étapes narratives
+           ════════════════════════════════════════ -->
+      <section id="parcours" class="section section--journey">
+
+        <div class="section-intro" style="padding-bottom:0">
+          <h2 class="h2 reveal" data-split="letters">Par où commencer ?</h2>
+          <p class="sub reveal" style="--d:100ms">
+            Pas d'inscription, pas de diagnostic. Juste quelques étapes pour avancer
+            à ton rythme — tu t'arrêtes quand tu veux.
+          </p>
+        </div>
+
+        <div class="journey">
+
+          <!-- Étape 1 -->
+          <article class="step reveal">
+            <div class="step-num">01</div>
+            <div class="step-body">
+              <h3 class="h3">Zéro friction</h3>
+              <p class="p">Une question unique et des boutons d'humeur. Rien à écrire si tu n'en as pas la force.</p>
+              <p class="p" style="margin-top: 10px; font-weight: 600; color: var(--text);">Est-ce que tu ressens cela en ce moment ?</p>
+              <div class="mood">
+                <button class="pill" type="button" data-mood="submerge">Je me sens submergé·e</button>
+                <button class="pill" type="button" data-mood="rumine">Je tourne en rond</button>
+                <button class="pill" type="button" data-mood="comprendre">Je veux juste comprendre</button>
+              </div>
+              <div class="mood-out" data-mood-out aria-live="polite"></div>
+            </div>
+          </article>
+
+          <!-- Étape 2 -->
+          <article class="step reveal" style="--d:80ms">
+            <div class="step-num">02</div>
+            <div class="step-body">
+              <h3 class="h3">Auto-évaluation douce</h3>
+              <p class="p">Des micro-scénarios du quotidien. Pas de score, pas d'étiquette. Juste des repères et des pistes.</p>
+              <p class="p" style="margin-top: 10px; font-weight: 600; color: var(--text);">Est-ce que cette situation du quotidien te parle ?</p>
+              <div class="scenario">
+                <div class="scenario-q">Quand tu ouvres tes mails ou ton ENT le matin, tu ressens…</div>
+                <div class="scenario-a">
+                  <button class="pill" type="button" data-scenario="serre">Une boule au ventre</button>
+                  <button class="pill" type="button" data-scenario="bruit">Un bruit mental continu</button>
+                  <button class="pill" type="button" data-scenario="vide">Plutôt du vide / décrochage</button>
+                </div>
+                <div class="scenario-out" data-scenario-out aria-live="polite"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Étape 3 -->
+          <article class="step reveal" style="--d:160ms">
+            <div class="step-num">03</div>
+            <div class="step-body">
+              <h3 class="h3">Simulateur « 1er rendez-vous »</h3>
+              <p class="p">Un chat fictif pour voir à quoi ressemble un premier échange : quelles questions, quels mots, quels silences.</p>
+              <p class="p" style="margin-top: 10px; font-weight: 600; color: var(--text);">Est-ce que cela te rassurerait de savoir à quoi ressemble un premier échange ?</p>
+              <div class="sim">
+                <div class="sim-log" data-sim-log aria-label="Conversation simulée"></div>
+                <div class="sim-actions">
+                  <button class="btn btn--soft"  type="button" data-sim="start">Démarrer</button>
+                  <button class="btn btn--ghost" type="button" data-sim="next" disabled>Continuer</button>
+                  <button class="btn btn--ghost" type="button" data-sim="reset">Réinitialiser</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Étape 4 -->
+          <article class="step reveal" style="--d:240ms">
+            <div class="step-num">04</div>
+            <div class="step-body">
+              <h3 class="h3">Orientation sans friction</h3>
+              <p class="p">Selon ton niveau d'anxiété sociale : texto/email pré-rempli, tchat immédiat, ou accueil physique.</p>
+              <div class="tabs" role="tablist" aria-label="Choix de contact">
+                <button class="tab is-active" type="button" role="tab" aria-selected="true"  data-tab="textuel">Textuel</button>
+                <button class="tab"           type="button" role="tab" aria-selected="false" data-tab="tchat">Tchat / Téléphone</button>
+                <button class="tab"           type="button" role="tab" aria-selected="false" data-tab="physique">Physique</button>
+              </div>
+              <div class="tabpanes">
+                <div class="pane is-active" role="tabpanel" data-pane="textuel">
+                  <p class="p" style="margin-bottom:12px">Pour éviter l'angoisse de l'appel, on prépare un message simple que tu peux adapter.</p>
+                  <label class="label" for="msg">Message</label>
+                  <textarea id="msg" class="textarea" rows="5">Bonjour, je traverse une période difficile (stress / fatigue / perte de motivation) et je souhaiterais un premier échange d'évaluation. Merci.</textarea>
+                  <div class="compose-actions" style="margin-top:12px">
+                    <button class="btn btn--primary" type="button" data-copy>Copier</button>
+                    <button class="btn btn--ghost"   type="button" data-email>Ouvrir un e-mail</button>
+                  </div>
+                  <p class="hint">Astuce : tu peux ajouter « Je préfère un premier contact par écrit ».</p>
+                </div>
+                <div class="pane" role="tabpanel" data-pane="tchat" hidden>
+                  <div class="calls">
+                    <a class="call" href="tel:3114"><span class="call-title">3114</span><span class="call-sub">Prévention suicide (24/7)</span></a>
+                    <a class="call" href="tel:3018"><span class="call-title">3018</span><span class="call-sub">Cyberharcèlement</span></a>
+                    <a class="call" href="tel:0800235236"><span class="call-title">0 800 235 236</span><span class="call-sub">Fil Santé Jeunes</span></a>
+                  </div>
+                  <p class="hint" style="margin-top:14px">Si tu n'arrives pas à parler, commence par : « Je ne sais pas trop quoi dire, mais ça ne va pas. »</p>
+                </div>
+                <div class="pane" role="tabpanel" data-pane="physique" hidden>
+                  <div class="places">
+                    <div class="place">
+                      <div class="place-title">MonSoutienPsy (Remboursé)</div>
+                      <div class="place-sub">Jusqu'à 12 séances par an entièrement remboursées chez un psychologue conventionné.</div>
+                      <div class="compose-actions" style="margin-top:12px">
+                        <a class="btn btn--primary btn--full" href="https://www.doctolib.fr/psychologue/france?service_id=8753" target="_blank" rel="noopener">Prendre RDV sur Doctolib (MonSoutienPsy)</a>
+                        <a class="btn btn--soft btn--full" href="https://monsoutienpsy.sante.gouv.fr/annuaire" target="_blank" rel="noopener">Annuaire officiel MonSoutienPsy</a>
+                      </div>
+                    </div>
+                    <div class="place">
+                      <div class="place-title">Santé Psy Étudiant</div>
+                      <div class="place-sub">Accompagnement psychologique gratuit et sans avance de frais pour tous les étudiants.</div>
+                      <div class="compose-actions" style="margin-top:12px">
+                        <a class="btn btn--primary btn--full" href="https://santepsy.etudiant.gouv.fr/" target="_blank" rel="noopener">Trouver un psychologue partenaire</a>
+                      </div>
+                    </div>
+                    <div class="place">
+                      <div class="place-title">Maisons des Adolescents (MDA)</div>
+                      <div class="place-sub">Accueil gratuit, anonyme et sans rendez-vous pour les jeunes de 11 à 25 ans.</div>
+                      <div class="compose-actions" style="margin-top:12px">
+                        <a class="btn btn--soft btn--full" href="https://www.anmda.fr/les-mda/carte-des-mda/" target="_blank" rel="noopener">Trouver la MDA la plus proche</a>
+                      </div>
+                    </div>
+                    <div class="place">
+                      <div class="place-title">CMP &amp; BAPU</div>
+                      <div class="place-sub">Centres Médico-Psychologiques et Bureaux d'Aide Psychologique Universitaire pour des consultations gratuites.</div>
+                      <div class="compose-actions" style="margin-top:12px">
+                        <a class="btn btn--soft btn--full" href="https://www.psycom.org/sinformer/les-lieux-de-soins/les-centres-medico-psychologiques-cmp/" target="_blank" rel="noopener">Trouver un CMP</a>
+                        <a class="btn btn--soft btn--full" href="https://www.etudiant.gouv.fr/fr/les-bureaux-d-aide-psychologique-universitaire-bapu-273" target="_blank" rel="noopener">Annuaire des BAPU</a>
+                      </div>
+                    </div>
+                  </div>
+                  <p class="hint" style="margin-top:14px">On ne te demande pas d'être « prêt ». Ces structures sont là pour t'accompagner à ton rythme.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /journey -->
+      </section>
+
+      <!-- ════════════════════════════════════════
+           RESSOURCES
+           ════════════════════════════════════════ -->
+      <section id="ressources" class="section section--resources">
+        <div class="section-intro">
+          <h2 class="h2 reveal" data-split="letters">Agir autour de toi aussi.</h2>
+          <p class="sub reveal" style="--d:100ms">
+            Parce que reconnaître que tu ne vas pas bien, c'est déjà du courage —
+            et savoir repérer ça chez les autres, ça peut changer quelque chose.
+          </p>
+        </div>
+        <div class="res-grid">
+          <div class="res-panel reveal">
+            <h3 class="h3">Premiers Secours en Santé Mentale</h3>
+            <p class="p">Former des sentinelles (pairs) dans les lycées et universités : repérer, écouter, orienter.</p>
+            <a class="link" href="#agir">Proposer un atelier →</a>
+          </div>
+          <div class="res-panel reveal" style="--d:100ms">
+            <h3 class="h3">SISM &amp; actions de campus</h3>
+            <p class="p">Fresques participatives, kits de vie, moments d'échange : faire exister la santé mentale dans le réel.</p>
+            <a class="link" href="#agir">Organiser une action →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ════════════════════════════════════════
+           CTA FINAL
+           ════════════════════════════════════════ -->
+      <section id="agir" class="section section--footer">
+        <div class="footer-inner">
+          <div class="footer-copy">
+            <h2 class="h2 reveal">Le premier pas<br>est le plus dur.</h2>
+            <p class="sub reveal" style="--d:80ms">
+              Il n'a pas besoin d'être parfait. Un message, un appel, ou juste
+              regarder les options disponibles — tout ça compte.
+            </p>
+            <div class="footer-cta reveal" style="--d:160ms">
+              <a class="btn btn--primary" href="#parcours">Voir les options d'aide</a>
+              <a class="btn btn--soft" href="https://www.doctolib.fr/psychologue/france?service_id=8753" target="_blank" rel="noopener">Prendre RDV (MonSoutienPsy)</a>
+            </div>
+            <p class="micro reveal" style="--d:240ms">
+              Urgence : <strong>15</strong> / <strong>112</strong> &nbsp;·&nbsp;
+              Écoute : <strong>3114</strong> (suicide) &nbsp;·&nbsp; <strong>3018</strong> (cyberharcèlement)
+            </p>
+          </div>
+          <div class="footer-meta reveal" style="--d:100ms">
+            <div>
+              <div class="meta-k">Gouvernance</div>
+              <div class="meta-v">Ministère &amp; Santé publique France · PSYCOM · collectifs de jeunes</div>
+            </div>
+            <div>
+              <div class="meta-k">Promesse</div>
+              <div class="meta-v">Gratuit · neutre · sans pub · sans compte</div>
+            </div>
+            <div>
+              <div class="meta-k">Conception</div>
+              <div class="meta-v">Mobile-first · ergonomie cognitive · animations douces</div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          <div>© PSYCOM — Campagne de sensibilisation 2026</div>
+          <button class="linklike" type="button" data-reduce-motion>
+            Réduire les animations
+          </button>
+        </footer>
+      </section>
+
+    </main>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
